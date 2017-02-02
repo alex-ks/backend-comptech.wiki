@@ -1,4 +1,4 @@
-# Запрос на обработку фотографии
+# Запрос на отправку фотографии на обработку
 ```HTTP
 POST http://host:port/rest/request_recognition
 Content-Type: application/json
@@ -22,7 +22,7 @@ Content-Type: application/json
 ```
 
 
-# Запрос на отправку фотографии на обработку
+# Запрос на обработку фотографии
 ```HTTP
 POST http://host:port/rest/start_recognition
 Content-Type: application/json
