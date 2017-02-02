@@ -1,5 +1,5 @@
 # Запрос на обработку фотографии
-```
+```HTTP
     POST http://host:port/rest/recognition
     Content-Type: application/json
 ```
@@ -17,7 +17,7 @@
 ```
 
 # Запрос на проверку обработки фотографии
-```
+```HTTP
     GET http://host:port/rest/complete
     Content-Type: application/json
 ```
@@ -34,7 +34,7 @@
 ```
 
 # Запрос для получения результатов обработки
-```
+```HTTP
     GET http://host:port/rest/result
     Content-Type: application/json
 ```
