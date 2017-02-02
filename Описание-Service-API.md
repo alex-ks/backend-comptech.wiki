@@ -49,14 +49,14 @@
 ```JSON
 {
     "pointLeftUp" : {
-        "x" : "..."
+        "x" : "...",
         "y" : "..."
-    }
+    },
     "pointRightDown" : {
-        "x" : "..."
+        "x" : "...",
         "y" : "..."
-    }        
-    "isValid" : "..."
+    },        
+    "isValid" : "...",
     "angle" : "..."
 }
 ```
