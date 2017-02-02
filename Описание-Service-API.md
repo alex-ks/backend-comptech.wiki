@@ -16,7 +16,7 @@
 }
 ```
 
-# Запрос на проверку готовности обработки фотографии
+# Запрос на проверку обработки фотографии
 ```
     GET http://host:port/rest/complete
     Content-Type: application/json
