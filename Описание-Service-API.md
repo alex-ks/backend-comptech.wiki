@@ -1,12 +1,14 @@
 # Запрос на обработку фотографии
 ```HTTP
-    POST http://host:port/rest/recognition
-    Content-Type: application/json
+POST http://host:port/rest/recognition
+Content-Type: application/json
 ```
 Запрос: 
 ```JSON
+{
     "photoId" : "...",
     "modelName" : "..."
+}
 ```
 
 Ответ:
@@ -18,13 +20,15 @@
 
 # Запрос на проверку обработки фотографии
 ```HTTP
-    GET http://host:port/rest/complete
-    Content-Type: application/json
+GET http://host:port/rest/complete
+Content-Type: application/json
 ```
 
 Запрос:
 ```JSON
+{
     "sessionUID" : "..."
+}
 ```
 
 Ответ:
@@ -35,8 +39,8 @@
 
 # Запрос для получения результатов обработки
 ```HTTP
-    GET http://host:port/rest/result
-    Content-Type: application/json
+GET http://host:port/rest/result
+Content-Type: application/json
 ```
 Запрос:
 ```JSON
