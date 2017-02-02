@@ -1,12 +1,11 @@
 # Запрос на обработку фотографии
 ```HTTP
-POST http://host:port/rest/recognition
+POST http://host:port/rest/request_recognition
 Content-Type: application/json
 ```
 Запрос: 
 ```JSON
 {
-    "photoId" : "...",
     "modelName" : "..."
 }
 ```
@@ -17,6 +16,27 @@ Content-Type: application/json
     "sessionUID" : "..."
 }
 и
+200 (при постановке на обработку)
+
+409 (если сервис занят)
+```
+
+
+# Запрос на отправку фотографии на обработку
+```HTTP
+POST http://host:port/rest/start_recognition
+Content-Type: application/json
+```
+Запрос: 
+```JSON
+{
+    "photo" : "...",
+    "sessionUID" : "..."
+}
+```
+
+Ответ:
+```JSON
 200 (при постановке на обработку)
 
 409 (если сервис занят)
