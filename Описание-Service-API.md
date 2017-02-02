@@ -16,32 +16,18 @@ Content-Type: application/json
 {
     "sessionUID" : "..."
 }
+и
+200 (в случае успешного выполнения)
+
+409 (если сервис занят)
 ```
 
-# Запрос на проверку обработки фотографии
-```HTTP
-GET http://host:port/rest/complete
-Content-Type: application/json
-```
-
-Запрос:
-```JSON
-{
-    "sessionUID" : "..."
-}
-```
-
-Ответ:
-```
-200 (если фотография уже обработана)  
-500 (если фотография еще в обработке)
-```
-
-# Запрос для получения результатов обработки
+# Запрос на результат обработки фотографии
 ```HTTP
 GET http://host:port/rest/result
 Content-Type: application/json
 ```
+
 Запрос:
 ```JSON
 {
@@ -63,4 +49,8 @@ Content-Type: application/json
     "isValid" : "...",
     "angle" : "..."
 }
+и
+200 (если фотография уже обработана)  
+
+409 (если фотография еще в обработке)
 ```
