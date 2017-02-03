@@ -63,3 +63,13 @@ dotnet run                     # build and run sample
       - Asp.Net.Sample.xproj
 - global.json
 - Asp.Net.Sample.sln
+
+#5. Ссылки по ASP.NET Core
+
+[Building your first ASP.NET Core MVC app with Visual Studio](https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/)
+
+[Handling requests with controllers in ASP.NET MVC Core](https://docs.microsoft.com/en-us/aspnet/core/mvc/controllers/actions)
+
+[Dependency injection into controllers](https://docs.microsoft.com/en-us/aspnet/core/mvc/controllers/dependency-injection)
+
+[ASP.NET Core class reference](https://docs.microsoft.com/en-us/aspnet/core/api/)
