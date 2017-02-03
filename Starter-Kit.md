@@ -1,0 +1,18 @@
+#0. Ликбез по CSharp
+
+Неопенсорсные лекции по C#:
+
+https://drive.google.com/drive/folders/0B1BQpQ3xKAzISUtmRTJxY09FTjA?usp=sharing
+
+#1. Установка .NET Core
+
+Для Windows желательно установить Visual Studio 2015 (Community) и .NET Core SDK. Для Linux - только SDK, редактирование кода - в любом текстовом редакторе (рекомендуется [Visual Studio Code](https://code.visualstudio.com/)).
+
+Установка .NET Core достаточно подробно расписана как для [Windows](https://www.microsoft.com/net/core#windowsvs2015), так и для [Linux](https://www.microsoft.com/net/core#linuxubuntu) на сайте Microsoft.
+
+В инструкции для Linux предлагается скачать пакет `dotnet-dev-1.0.0-preview2.1-003177`, но нам нужен пакет `dotnet-dev-1.0.0-preview2-003131`. Все остальные шаги не меняются.
+
+#2. Установка REST-клиента
+
+Для тестирования сервиса пригодится приложение, способное отправлять HTTP-запросы. Для Chrome есть приложение [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop), для Firefox - расширение [HttpRequester](https://addons.mozilla.org/ru/firefox/addon/httprequester/), но можно пользоваться любым инструментом.
+
