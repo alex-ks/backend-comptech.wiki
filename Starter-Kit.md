@@ -1,8 +1,11 @@
-#0. Ликбез по CSharp
+#0. Ликбез
 
 Неопенсорсные лекции по C#:
 
 https://drive.google.com/drive/folders/0B1BQpQ3xKAzISUtmRTJxY09FTjA?usp=sharing
+
+Коротко о HTTP и REST:
+https://habrahabr.ru/post/50147/
 
 #1. Установка .NET Core
 
