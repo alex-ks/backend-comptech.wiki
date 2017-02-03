@@ -39,6 +39,7 @@ dotnet run                     # build and run sample
 
 #4. Структура Sample
 
+[Комментарии будут добавлены позже]
 - src
    - Asp.Net.Sample
       - Controllers
