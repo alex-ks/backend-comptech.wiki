@@ -19,3 +19,46 @@ https://habrahabr.ru/post/50147/
 
 Для тестирования сервиса пригодится приложение, способное отправлять HTTP-запросы. Для Chrome есть приложение [Postman](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop), для Firefox - расширение [HttpRequester](https://addons.mozilla.org/ru/firefox/addon/httprequester/), но можно пользоваться любым инструментом.
 
+#3. Сборка и запуск sample
+
+##Сборка и запуск из командной строки
+
+```bash
+cd <repo root>/Asp.Net.Sample  # go to solution directory
+dotnet restore                 # restore solution dependencies
+cd src/Asp.Net.Sample          # go to project directory
+dotnet run                     # build and run sample
+```
+
+##Сборка и запуск в Visual Studio
+
+При открытии решения в Visual Studio восстановление зависимостей будет произведено автоматически.
+Для сборки проекта используйте `Ctrl+Shift+B`.
+
+Для запуска есть две опции: с помощью IIS Express (встроен в Visual Studio) в качестве сервера, и непосредственно сам сервис (приложения ASP.NET Core являются self-hosted и содержат в себе сервер Kestrel).
+
+#4. Структура Sample
+
+- src
+   - Asp.Net.Sample
+      - Controllers
+         - UsersController.cs
+      - Data
+         - ApplicationDbContext.cs
+         - ApplicationRole.cs
+         - ApplicationUser.cs
+      - Migrations
+      - Models
+         - RegisterRequest.cs
+      - Properties
+         - launchSettings.json
+      - appsettings.json
+      - nuget.config
+      - Program.cs
+      - project.json
+      - ServiceResources.resx
+      - Startup.cs
+      - web.config
+      - Asp.Net.Sample.xproj
+- global.json
+- Asp.Net.Sample.sln
