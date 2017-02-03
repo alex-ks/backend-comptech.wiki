@@ -13,7 +13,7 @@ https://habrahabr.ru/post/50147/
 
 Установка .NET Core достаточно подробно расписана как для [Windows](https://www.microsoft.com/net/core#windowsvs2015), так и для [Linux](https://www.microsoft.com/net/core#linuxubuntu) на сайте Microsoft.
 
-В инструкции для Linux предлагается скачать пакет `dotnet-dev-1.0.0-preview2.1-003177`, но нам нужен пакет `dotnet-dev-1.0.0-preview2-003131`. Все остальные шаги не меняются.
+В инструкции для Linux Ubuntu предлагается скачать пакет `dotnet-dev-1.0.0-preview2.1-003177`, но нам нужен пакет `dotnet-dev-1.0.0-preview2-003131`. Все остальные шаги не меняются. Как поставить .NET Core 1.0.1 для Debian - пока открытый вопрос.
 
 #2. Установка REST-клиента
 
