@@ -56,7 +56,7 @@ Content-Type: application/json
 ```
 
 Ответ:
-```JSON
+```JS
 {
     "pointLeftUp" : {
         "x" : "...",
@@ -66,10 +66,11 @@ Content-Type: application/json
         "x" : "...",
         "y" : "..."
     },        
-    "isValid" : "...",
-    "angle" : "..."
+    "isValid" : ..., // true/false
 }
+```
 и
+```
 200 (если фотография уже обработана)  
 
 409 (если фотография еще в обработке)
